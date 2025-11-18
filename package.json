@@ -1,5 +1,5 @@
 {
-  "name": "@metamcp/mcp-server-metamcp",
+  "name": "@iflow-mcp/mcp-server-metamcp",
   "version": "0.6.5",
   "description": "MCP Server MetaMCP manages all your other MCPs in one MCP.",
   "scripts": {
